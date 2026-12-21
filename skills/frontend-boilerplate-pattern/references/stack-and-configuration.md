@@ -4,7 +4,7 @@ This is a starting profile derived from the Studilo frontend manifest and config
 
 ## Minimum foundation
 
-For a new TypeScript Next.js App Router project, install `next`, `react`, `react-dom`, `typescript`, `@types/node`, `@types/react`, and `@types/react-dom`. Match compatible React, Next.js and type versions. Add `tailwindcss` and `@tailwindcss/postcss` when using the Studilo styling conventions. Use pnpm and commit its lockfile. An existing project's package manager and version constraints remain authoritative unless the task explicitly changes them.
+For a new TypeScript Next.js App Router project, install `next`, `react`, `react-dom`, `typescript`, `@types/node`, `@types/react`, and `@types/react-dom`. Match compatible React, Next.js and type versions. Add `tailwindcss` and the appropriate integration for the chosen build tool when using the project's styling conventions. Respect the user's choice of npm, pnpm, Yarn or Bun; otherwise follow existing project configuration or use an appropriate available manager for a new project. Maintain the chosen manager's lockfile according to project instructions; never require pnpm solely because of this skill.
 
 The source project uses strict TypeScript, `moduleResolution: bundler`, the Next.js TypeScript plugin and the `@/*` alias to `./src/*`. Its PostCSS configuration uses `@tailwindcss/postcss`. Inspect the current framework and Tailwind documentation before generating configuration; avoid copying obsolete options. Keep `src/app` for routes and `src/feature` for feature modules.
 
