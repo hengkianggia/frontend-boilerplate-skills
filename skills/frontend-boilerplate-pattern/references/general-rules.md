@@ -4,7 +4,7 @@ These rules adapt the original project's conventions for a new feature-based Nex
 
 ## Architecture and naming
 
-Use the App Router for routes, feature modules in `src/feature`, and shared components, hooks, utilities and state only when they are reusable across features. See [architecture](architecture.md). Keep route files focused on routing and compose views, containers and feature components where useful. Create only the layers needed. Use PascalCase for components, `use` prefixes for hooks, camelCase for functions and utilities, and the project's established directory conventions. Follow the existing export conventions and use TypeScript to describe public data and props.
+For new projects, the App Router and feature modules in `src/feature` are defaults; preserve an existing project's routing and layout and respect explicit user choices. Place shared components, hooks, utilities and state where they can be reused across features. See [architecture](architecture.md). Keep route files focused on routing and compose views, containers and feature components where useful. Create only the layers needed. Use PascalCase for components, `use` prefixes for hooks, camelCase for functions and utilities, and the project's established directory conventions. Follow existing export and type conventions.
 
 ## Data and state
 
